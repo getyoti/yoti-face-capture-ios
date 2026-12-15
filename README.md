@@ -11,7 +11,7 @@ YotiFaceCapture provides a simplified way of capturing a face. It performs face 
 ### Swift Package Manager
 Add the following line to your `Package.swift` file:
 ```swift
-.package(url: "https://github.com/getyoti/yoti-face-capture-ios.git", from: "9.0.1")
+.package(url: "https://github.com/getyoti/yoti-face-capture-ios.git", from: "9.1.1")
 ```
 ...or add our package in Xcode via `File -> Swift Packages -> Add Package Dependency...` using the URL of this repository.
 

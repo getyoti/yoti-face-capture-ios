@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "YotiFaceCapture",
-            url: "https://github.com/getyoti/yoti-face-capture-ios/releases/download/v9.0.1/YotiFaceCapture.zip",
-            checksum: "45fbac0232f53269bc792bceeb79df8135ffe417706a509cef80e0f53218e8d5"
+            url: "https://github.com/getyoti/yoti-face-capture-ios/releases/download/v9.1.0/YotiFaceCapture.zip",
+            checksum: "7d9f216b2206e40ea4ad9c7e83bd9e085ea9882b81120ceaa46e5978c86569e5"
         )
     ]
 )

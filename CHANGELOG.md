@@ -1,5 +1,8 @@
 # ChangeLog
 
+## Version 9.1.1
+- Fixes the Swift Package Manager manifest, which still resolved the 9.0.1 binary for version 9.1.0.
+
 ## Version 9.1.0
 - Introduces an opt-out analysis result throttling mechanism under option `discardsLateAnalysisResults`, which discards results while the delegate is still busy handling the previous result.
 
